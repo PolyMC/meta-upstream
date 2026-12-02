@@ -13134,9 +13134,16 @@
     {
         "installer_sha1": "1192755b853dc34c196858eaaf94dc3211626d8e",
         "installer_size": 3693622,
-        "latest": true,
+        "latest": false,
         "mc_version": "26.3",
         "version": "26.3.0.118"
+    },
+    {
+        "installer_sha1": "088eb0a44f7644ad86fd65a35f30e1c9ad27723d",
+        "installer_size": 3693624,
+        "latest": true,
+        "mc_version": "26.3",
+        "version": "26.3.0.119"
     },
     {
         "installer_sha1": "804ef87d7bb1d1be824afa7d6094ce086b49bf74",
