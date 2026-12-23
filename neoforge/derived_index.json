@@ -3,21 +3,21 @@
         "installer_sha1": "510ad25b2d2679efc88d3c7c913bb49001fe7f14",
         "installer_size": 7388223,
         "latest": false,
-        "mc_version": "1.25w14craftmine",
+        "mc_version": "25w14craftmine",
         "version": "0.25w14craftmine.3-beta"
     },
     {
         "installer_sha1": "d85e94c62d6c6518f8a93541c22cb66c3301b39d",
         "installer_size": 7376542,
         "latest": false,
-        "mc_version": "1.25w14craftmine",
+        "mc_version": "25w14craftmine",
         "version": "0.25w14craftmine.4-beta"
     },
     {
         "installer_sha1": "a01f0efca33b9cd49b91298a2b593689a7c7efa7",
         "installer_size": 7376922,
         "latest": true,
-        "mc_version": "1.25w14craftmine",
+        "mc_version": "25w14craftmine",
         "version": "0.25w14craftmine.5-beta"
     },
     {
