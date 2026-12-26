@@ -6351,9 +6351,16 @@
     {
         "installer_sha1": "616fbe33217edd12e7a74b0264176efa831a1cdd",
         "installer_size": 6992416,
-        "latest": true,
+        "latest": false,
         "mc_version": "1.21.1",
         "version": "21.1.268"
+    },
+    {
+        "installer_sha1": "39b3e7c8218de489a460a7a2bd9f0709aa3146cf",
+        "installer_size": 6992420,
+        "latest": true,
+        "mc_version": "1.21.1",
+        "version": "21.1.269"
     },
     {
         "installer_sha1": "2f2d467eb65106eb41d8a422c4abce4eea1f246a",
