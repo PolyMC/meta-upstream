@@ -1,43 +1,5 @@
 [
     {
-        "build": 893,
-        "downloads": [
-            {
-                "maxJavaMajor": 26,
-                "minJavaMajor": 17,
-                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-16%2B893/GTNH-daily-2026-12-16%2B893-mmcprism-java17-26.zip"
-            },
-            {
-                "maxJavaMajor": 8,
-                "minJavaMajor": 8,
-                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-16%2B893/GTNH-daily-2026-12-16%2B893-mmcprism-java8.zip"
-            }
-        ],
-        "releaseTime": "2026-12-16T15:02:46+00:00",
-        "tag": "daily-2026-12-16+893",
-        "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/tag/daily-2026-12-16%2B893",
-        "version": "2.10.0-nightly-2026-12-16"
-    },
-    {
-        "build": 894,
-        "downloads": [
-            {
-                "maxJavaMajor": 26,
-                "minJavaMajor": 17,
-                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-16%2B894/GTNH-daily-2026-12-16%2B894-mmcprism-java17-26.zip"
-            },
-            {
-                "maxJavaMajor": 8,
-                "minJavaMajor": 8,
-                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-16%2B894/GTNH-daily-2026-12-16%2B894-mmcprism-java8.zip"
-            }
-        ],
-        "releaseTime": "2026-12-16T19:33:46+00:00",
-        "tag": "daily-2026-12-16+894",
-        "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/tag/daily-2026-12-16%2B894",
-        "version": "2.10.0-nightly-2026-12-16-02"
-    },
-    {
         "build": 896,
         "downloads": [
             {
@@ -397,5 +359,24 @@
         "tag": "daily-2026-12-30+925",
         "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/tag/daily-2026-12-30%2B925",
         "version": "2.10.0-nightly-2026-12-30"
+    },
+    {
+        "build": 927,
+        "downloads": [
+            {
+                "maxJavaMajor": 26,
+                "minJavaMajor": 17,
+                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-31%2B927/GTNH-daily-2026-12-31%2B927-mmcprism-java17-26.zip"
+            },
+            {
+                "maxJavaMajor": 8,
+                "minJavaMajor": 8,
+                "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/download/daily-2026-12-31%2B927/GTNH-daily-2026-12-31%2B927-mmcprism-java8.zip"
+            }
+        ],
+        "releaseTime": "2026-12-31T01:54:40+00:00",
+        "tag": "daily-2026-12-31+927",
+        "url": "https://github.com/GTNewHorizons/GTNH-Daily-Builds/releases/tag/daily-2026-12-31%2B927",
+        "version": "2.10.0-nightly-2026-12-31"
     }
 ]
