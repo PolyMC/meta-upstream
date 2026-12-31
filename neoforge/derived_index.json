@@ -13449,9 +13449,16 @@
     {
         "installer_sha1": "84e9a3b4b280d48fde848ee60d05bad6836fccbd",
         "installer_size": 3761921,
-        "latest": true,
+        "latest": false,
         "mc_version": "26.4.1",
         "version": "26.4.1.8-beta"
+    },
+    {
+        "installer_sha1": "d86ca65cb2708a35ba315fb009014bd970ec02be",
+        "installer_size": 3761921,
+        "latest": true,
+        "mc_version": "26.4.1",
+        "version": "26.4.1.9-beta"
     },
     {
         "installer_sha1": "804ef87d7bb1d1be824afa7d6094ce086b49bf74",
