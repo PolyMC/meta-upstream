@@ -11692,9 +11692,16 @@
     {
         "installer_sha1": "e74df73db9d4d34c5f100da3b443345f95955df8",
         "installer_size": 11404867,
-        "latest": true,
+        "latest": false,
         "mc_version": "26.1.2",
         "version": "26.1.2.131"
+    },
+    {
+        "installer_sha1": "c6db82455fef129b8830e42f7c70a83c24e69c55",
+        "installer_size": 11404868,
+        "latest": true,
+        "mc_version": "26.1.2",
+        "version": "26.1.2.132"
     },
     {
         "installer_sha1": "e66b28ccf38a5bfaa8931aeb7013aa17c0751549",
@@ -13169,9 +13176,23 @@
     {
         "installer_sha1": "13cdb5f2f1a9c7b779ca02376ba751e8f20a891f",
         "installer_size": 3693620,
-        "latest": true,
+        "latest": false,
         "mc_version": "26.3",
         "version": "26.3.0.120"
+    },
+    {
+        "installer_sha1": "00e7f95b48e001a4aaea6361e725938f5f8bd2fb",
+        "installer_size": 3693620,
+        "latest": false,
+        "mc_version": "26.3",
+        "version": "26.3.0.121"
+    },
+    {
+        "installer_sha1": "6351d8eaac931c7c0ae2c2250bfbeb9ca59d6a6b",
+        "installer_size": 3693623,
+        "latest": true,
+        "mc_version": "26.3",
+        "version": "26.3.0.122"
     },
     {
         "installer_sha1": "aa6c110cdadb85d8cd6e1e4eabd60c0c60d3c25e",
@@ -13484,9 +13505,16 @@
     {
         "installer_sha1": "7ac1c0a69829e1733a78fb0712f145c46fd68cf7",
         "installer_size": 3760401,
-        "latest": true,
+        "latest": false,
         "mc_version": "26.4.1",
         "version": "26.4.1.10-beta"
+    },
+    {
+        "installer_sha1": "80bd16eff1301167197638dc13fd2cf6a920a7dd",
+        "installer_size": 3760399,
+        "latest": true,
+        "mc_version": "26.4.1",
+        "version": "26.4.1.11-beta"
     },
     {
         "installer_sha1": "804ef87d7bb1d1be824afa7d6094ce086b49bf74",
